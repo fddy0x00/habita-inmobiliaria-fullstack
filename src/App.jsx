@@ -18,6 +18,7 @@ import {
   ShieldCheck,
   Home,
 } from "lucide-react";
+import logo from "./assets/Logo/logo.png";
 
 const properties = [
   {
@@ -293,7 +294,7 @@ export default function App() {
             className="w-fit transition-opacity duration-300 hover:opacity-75"
           >
             <img
-              src="/src/assets/Logo/logo.png"
+              src={logo}
               alt="HABITA — Propiedades, Limpieza y Mantención"
               className="block h-auto w-[158px] shrink-0 object-contain sm:w-[210px] lg:w-[250px]"
             />
