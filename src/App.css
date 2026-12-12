@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+    --color-habita: #172B36;
+    --color-arena: #D8C7AD;
+    --color-marfil: #F7F5F0;
+    --color-salvia: #7C8A78;
+    --color-grafito: #292929;
+
+    --font-display: "DM Serif Display", serif;
+    --font-body: "Manrope", sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #F7F5F0;
+    color: #292929;
+    font-family: var(--font-body);
+}
+
+::selection {
+    background: #D8C7AD;
+    color: #172B36;
+}
