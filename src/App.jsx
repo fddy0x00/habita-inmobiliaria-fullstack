@@ -19,6 +19,7 @@ import {
   Home,
 } from "lucide-react";
 import logo from "./assets/Logo/logo.png";
+import logoFooter from "../public/imagenes/logo-footer.png";
 
 const properties = [
   {
@@ -881,7 +882,7 @@ export default function App() {
               className="group inline-flex rounded-sm transition-opacity duration-300 hover:opacity-80 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#D8C7AD] focus-visible:ring-offset-4 focus-visible:ring-offset-[#101F27]"
             >
               <img
-                src="../public/imagenes/habita-logo-footer-transparente.png"
+                src={logoFooter}
                 alt="HABITA — Propiedades, Limpieza y Mantención"
                 className="block h-auto w-[190px] object-contain sm:w-[230px]"
                 loading="lazy"
